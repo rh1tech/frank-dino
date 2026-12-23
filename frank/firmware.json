@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-dino",
+  "name": "frank-dino",
+  "category": "computer",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "none",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "For the dino_z80 board, which has a real Z80 on it.",
+      "summary": "For the dino_z80 board, which has a real Z80 on it. The RP2350 plays the rest of a ZX Spectrum 128.",
+      "highlights": [
+        "A real Z80 CPU; the RP2350B is the rest of the computer.",
+        "ZX Spectrum 128 on HDMI.",
+        "For the dino_z80 board (frank-lab)."
+      ]
+    },
+    "ru": {
+      "excerpt": "Для платы dino_z80, на которой стоит настоящий Z80.",
+      "summary": "Для платы dino_z80, на которой стоит настоящий Z80. RP2350 изображает всё остальное от ZX Spectrum 128.",
+      "highlights": [
+        "Настоящий процессор Z80; RP2350B — весь остальной компьютер.",
+        "ZX Spectrum 128 по HDMI.",
+        "Для платы dino_z80 (frank-lab)."
+      ]
+    },
+    "uk": {
+      "excerpt": "Для плати dino_z80, на якій стоїть справжній Z80.",
+      "summary": "Для плати dino_z80, на якій стоїть справжній Z80. RP2350 вдає все інше від ZX Spectrum 128.",
+      "highlights": [
+        "Справжній процесор Z80; RP2350B — увесь решта комп’ютера.",
+        "ZX Spectrum 128 через HDMI.",
+        "Для плати dino_z80 (frank-lab)."
+      ]
+    },
+    "be": {
+      "excerpt": "Для платы dino_z80, на якой стаіць сапраўдны Z80.",
+      "summary": "Для платы dino_z80, на якой стаіць сапраўдны Z80. RP2350 выконвае ролю ўсяго астатняга ў ZX Spectrum 128.",
+      "highlights": [
+        "Сапраўдны працэсар Z80; RP2350B — увесь астатні камп’ютар.",
+        "ZX Spectrum 128 праз HDMI.",
+        "Для платы dino_z80 (frank-lab)."
+      ]
+    },
+    "de": {
+      "excerpt": "Für die Platine dino_z80, auf der ein echter Z80 sitzt.",
+      "summary": "Für die Platine dino_z80, auf der ein echter Z80 sitzt. Den Rest des ZX Spectrum 128 übernimmt der RP2350.",
+      "highlights": [
+        "Eine echte Z80-CPU; der RP2350B ist der Rest des Rechners.",
+        "ZX Spectrum 128 über HDMI.",
+        "Für die dino_z80-Platine (frank-lab)."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png"
+  ],
+  "entries": [
+    {
+      "id": "dino",
+      "title": "frank-dino",
+      "description": "A ZX Spectrum 128 around a real Z80: firmware for the dino_z80 board.",
+      "launcher": false
+    }
+  ]
+}
