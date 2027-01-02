@@ -19,7 +19,6 @@
 #include <tusb.h>
 
 #include "joymap.h"
-extern void hcd_rp2040_in_listen(void);   /* drivers/tinyusb */
 #include "xinput_host.h"
 
 #include "menu.h"
@@ -679,6 +678,5 @@ void usbkbd_init(void) {
 
 void usbkbd_task(void) {
     tuh_task();
-    hcd_rp2040_in_listen();   /* a device muted by a lost ACK is heard again */
     repeat_task();
 }
